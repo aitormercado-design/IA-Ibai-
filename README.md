@@ -1,11 +1,14 @@
-<div align="center">
+# Academia IA Ibai - Sistema Operativo de Aprendizaje
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Este proyecto es el motor de aprendizaje personalizado diseñado exclusivamente para Ibai.
 
-  <h1>Built with AI Studio</h2>
+## Arquitectura
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Motor del Mentor**: Backend en Express que se comunica con el API de Gemini. Se encarga de procesar el contexto, la memoria del alumno y decidir la intervención pedagógica óptima.
+- **Memoria del Alumno**: Almacenamiento en memoria (preparado para migración a base de datos persistente) que guarda el progreso, las habilidades dominadas y las preferencias.
+- **Frontend (React + Vite)**: 
+  - `Dashboard.tsx`: Panel principal de estado.
+  - `Workspace.tsx`: El laboratorio dinámico donde suceden las interacciones con el Mentor.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## Desarrollo
+- `npm run dev` para iniciar el entorno full-stack.
